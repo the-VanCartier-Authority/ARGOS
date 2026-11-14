@@ -1,0 +1,51 @@
+name: Kaggle access check
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    environment: chatgptwork_access
+    steps:
+      - name: Install Kaggle CLI
+        run: python -m pip install --disable-pip-version-check kaggle
+      - name: Read private ARGOS notebook status
+        env:
+          ARGOS_KAGGLE_CREDENTIAL: ${{ secrets.KAGGLE_API_KEY }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import subprocess
+
+          env = os.environ.copy()
+          credential = env.pop("ARGOS_KAGGLE_CREDENTIAL", "").strip()
+          if not credential:
+              raise SystemExit("KAGGLE_API_KEY is missing from chatgptwork_access.")
+          if credential.startswith("{"):
+              try:
+                  legacy = json.loads(credential)
+                  username, key = legacy["username"], legacy["key"]
+                  if not all(isinstance(value, str) and value.strip() for value in (username, key)):
+                      raise ValueError
+              except (ValueError, KeyError, TypeError):
+                  raise SystemExit("KAGGLE_API_KEY must contain a Kaggle token or a valid legacy JSON with username and key.") from None
+              env.update(KAGGLE_USERNAME=username, KAGGLE_KEY=key)
+          else:
+              env["KAGGLE_API_TOKEN"] = credential
+
+          result = subprocess.run(
+              ["kaggle", "kernels", "status", "jafs696/argos-v0-6-bounded-command-editor-gpu-test"],
+              env=env, capture_output=True, text=True, timeout=120,
+          )
+          if result.returncode:
+              diagnostic = result.stdout + result.stderr
+              for status in ("401", "403", "404", "429"):
+                  if status in diagnostic:
+                      raise SystemExit(f"Kaggle status request failed with HTTP {status}.")
+              raise SystemExit(f"Kaggle status command failed with exit code {result.returncode}.")
+          print("Kaggle read-only access to the private ARGOS notebook verified.")
+          PY
