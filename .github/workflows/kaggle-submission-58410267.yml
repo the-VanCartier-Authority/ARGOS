@@ -1,0 +1,112 @@
+name: Read ARGOS Kaggle submission 58410267
+on:
+  push:
+    branches:
+      - audit/kaggle-submission-58410267
+    paths:
+      - .github/workflows/kaggle-submission-58410267.yml
+permissions: {}
+jobs:
+  read-status:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: chatgptwork_access
+    steps:
+      - name: Install the Kaggle client
+        run: python -m pip install --disable-pip-version-check kaggle==2.2.5 six==1.17.0
+      - name: Read submission and quota from Kaggle
+        env:
+          ARGOS_KAGGLE_CREDENTIAL: ${{ secrets.KAGGLE_API_KEY }}
+        shell: bash
+        run: |
+          python - <<'PY'
+          import datetime as dt
+          import json
+          import os
+          from zoneinfo import ZoneInfo
+
+          raw = os.environ.pop("ARGOS_KAGGLE_CREDENTIAL", "").strip()
+          if not raw:
+              raise SystemExit("KAGGLE_API_KEY unavailable in chatgptwork_access")
+          if raw.startswith("{"):
+              try:
+                  credential = json.loads(raw)
+                  username, key = credential["username"], credential["key"]
+                  assert username.lower() == "jafs696" and key
+              except (ValueError, KeyError, TypeError, AttributeError, AssertionError):
+                  raise SystemExit("Configured credential is invalid or belongs to a different account") from None
+              os.environ["KAGGLE_USERNAME"] = username
+              os.environ["KAGGLE_KEY"] = key
+          else:
+              os.environ["KAGGLE_API_TOKEN"] = raw
+
+          from kaggle.api.kaggle_api_extended import KaggleApi
+          from kagglesdk.competitions.types.competition_api_service import ApiGetSubmissionRequest
+
+          competition = "gemma-4-developer-agent"
+          reference = 58410267
+          api = KaggleApi()
+          api.authenticate()
+          fields = {}
+          try:
+              listing = api.competition_submissions(competition, page_size=100) or []
+              if not any(item and item.ref == reference for item in listing):
+                  raise SystemExit("Submission missing from authenticated competition history")
+              with api.build_kaggle_client() as client:
+                  try:
+                      transport = client.http_client()
+                      prior = transport._response_processor
+                      def capture_update_fields(response):
+                          if prior:
+                              prior(response)
+                          try:
+                              data = response.json()
+                              if isinstance(data.get("submission"), dict):
+                                  data = data["submission"]
+                              for k in ("lastUpdated", "lastUpdatedAt", "lastUpdatedDate", "statusLastUpdated",
+                                        "lastModified", "lastModifiedAt", "updatedAt", "dateUpdated", "lastScoredDate", "scoredAt"):
+                                  v = data.get(k)
+                                  if isinstance(v, (str, int, float)):
+                                      fields[k] = str(v)[:80]
+                          except (ValueError, AttributeError, TypeError):
+                              pass
+                      transport._response_processor = capture_update_fields
+                  except AttributeError:
+                      pass
+                  request = ApiGetSubmissionRequest()
+                  request.ref = reference
+                  submission = client.competitions.competition_api_client.get_submission(request)
+              quota = api.competition_get_submission_limits(competition)
+          except Exception as error:
+              response = getattr(error, "response", None)
+              status = getattr(response, "status_code", None)
+              raise SystemExit(f"Kaggle read failed: {type(error).__name__}, HTTP {status}") from None
+          if submission.ref != reference:
+              raise SystemExit("Unexpected submission ID in Kaggle response")
+          now = dt.datetime.now(dt.timezone.utc)
+          submitted = submission.date
+          if submitted is not None and submitted.tzinfo is None:
+              submitted = submitted.replace(tzinfo=dt.timezone.utc)
+          recorded = {
+              "submission_id": submission.ref,
+              "authenticated_history_match": True,
+              "file_name": submission.file_name,
+              "status": submission.status.name if submission.status else None,
+              "submitted_at_utc": submitted.isoformat() if submitted else None,
+              "observed_at_utc": now.isoformat(),
+              "observed_at_mexico_city": now.astimezone(ZoneInfo("America/Mexico_City")).isoformat(),
+              "kaggle_update_fields": fields,
+              "public_score": submission.public_score or None,
+              "private_score": submission.private_score or None,
+              "evaluator_error": (submission.error_description or "").replace(raw, "[redacted]") or None,
+              "quota_utc_day": now.date().isoformat(),
+              "submissions_today": quota.num_today,
+              "lifetime_submissions": quota.num_total,
+              "remaining_today": quota.num_allowed_now,
+              "limited_by_total": quota.limited_by_total,
+          }
+          line = json.dumps(recorded, ensure_ascii=True)
+          print("ARGOS_KAGGLE_RESULT " + line)
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as out:
+              out.write("# Kaggle submission 58410267\n\n" + line + "\n")
+          PY
