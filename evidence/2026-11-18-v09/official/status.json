@@ -1,0 +1,14 @@
+{
+  "submission_id": 58524819,
+  "status": "PENDING",
+  "file_name": "submission.zip",
+  "total_bytes_reported": 0,
+  "description": "ARGOS v0.9 | behavioral reproduction before source exploration | Gemma4 12B | CPU PASS",
+  "error": null,
+  "public_score": null,
+  "private_score": null,
+  "submitted_at_utc": "2026-11-18T20:39:15.643000+00:00",
+  "submitted_at_mexico_city": "2026-11-18T14:39:15.643000-06:00",
+  "kaggle_update_fields": {},
+  "verified_at_utc": "2026-11-18T20:42:10.771116+00:00"
+}

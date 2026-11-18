@@ -1,0 +1,8 @@
+{
+  "submission_id": 58524819,
+  "candidate_sha256": "4a5f116d9778f9c9e17530959dee1d898c79239a437320e143a175d83c0803ae",
+  "downloaded_sha256": "4a5f116d9778f9c9e17530959dee1d898c79239a437320e143a175d83c0803ae",
+  "bytes": 1866,
+  "byte_identical_to_cpu_output_and_candidate": true,
+  "baseline_v08_unchanged": true
+}

@@ -1,0 +1,115 @@
+{
+  "timestamp_utc": "2026-11-18T20:37:47.555264+00:00",
+  "python": "3.12.13",
+  "mode": "Kaggle CPU preflight",
+  "packages": {
+    "adk-submission": "0.2.13",
+    "google-adk": "1.36.1",
+    "google-genai": "2.11.0",
+    "swegemma": "0.2.11",
+    "adk-eval-core": "0.1.0"
+  },
+  "wheel_sha256": {
+    "google_genai-2.11.0-py3-none-any.whl": "5bc8186100e1d34d691fbe0cba392b7e04e98d286ca952323a6672d054accf95",
+    "google_adk-1.36.1-py3-none-any.whl": "1a2f6868c509e3151fb0de3575a7d18b45c338be86f420924dad74e7193631a0",
+    "adk_eval_core-0.1.0-py3-none-any.whl": "e614e1b2fe8d886a634871e4c57f9887e1cc66e8c27300f8503a43c6e3ca82f3",
+    "adk_submission-0.2.13-py3-none-any.whl": "f156f0bd84580ccb9334726d114d7a5481f16d3a6e2887cc4d276ced0ef8d99d",
+    "swegemma-0.2.11-py3-none-any.whl": "9ad876581f3acde8ec3c369858f0834e2b9f41a3cffce3ca42f09cb090aea9d3"
+  },
+  "candidate_manifest": {
+    "version": "v0.9",
+    "sha256": "4a5f116d9778f9c9e17530959dee1d898c79239a437320e143a175d83c0803ae",
+    "bytes": 1866,
+    "baseline_sha256": "a060a2460f56a39b1f2473c255c82c003d87f334e0d0627c913d6f932833ad51",
+    "behavioral_change": "Only instruction: bounded observation followed by an executable behavioral reproduction before further source searches; reserve calls for edit/verify.",
+    "metadata_change": "description version label",
+    "changed_semantic_fields": [
+      "description",
+      "instruction"
+    ],
+    "unchanged_generation_config": {
+      "temperature": 0.2,
+      "top_p": 0.95,
+      "max_output_tokens": 2048,
+      "thinking_config": {
+        "thinking_budget": 1024,
+        "include_thoughts": true
+      }
+    },
+    "unchanged_model": "gemma-4-12b-it-qat-w4a16-ct",
+    "unchanged_evaluation": {
+      "evaluation": {
+        "max_tool_calls": 20,
+        "max_time_minutes": 5,
+        "max_turns": 50
+      }
+    },
+    "members_sha256": {
+      "agent.yaml": "ea2eab19008bdf7914aef4d45bd8af6f3640aabe060918da5f17d47cd27f7abb",
+      "eval_config.yaml": "0465aea7eded549e607c06206f47d71da38cf8a0cc6ea767761b29c4e5606ad0"
+    },
+    "evidence_v08_trace_sha256": "e1a185e5392af1fecc93a1de040977be209e90628aadf884260360a81ca73f74",
+    "gpu_private_runs_v08": 1,
+    "gpu_private_runs_v09": 0,
+    "acceptance_for_submission": [
+      "Official validate_directory PASS",
+      "Official compile_submission PASS",
+      "Allowed single base model",
+      "Private CPU notebook COMPLETE",
+      "Exact output ZIP hash match",
+      "UTC daily quota available",
+      "No pending official submission",
+      "Never modify main"
+    ]
+  },
+  "model_registry_allowlist": [
+    "gemma-4-12b-it-qat-w4a16-ct",
+    "gemma-4-31b-it-qat-w4a16-ct",
+    "gemma-4-e2b-it-qat-w4a16-ct",
+    "gemma-4-e4b-it-qat-w4a16-ct"
+  ],
+  "gpu": false,
+  "inference": false,
+  "candidates": [
+    {
+      "version": "v0.9",
+      "validate_directory": "PASS",
+      "compile_submission": "PASS",
+      "source_sha256": "4a5f116d9778f9c9e17530959dee1d898c79239a437320e143a175d83c0803ae",
+      "members_sha256": {
+        "agent.yaml": "ea2eab19008bdf7914aef4d45bd8af6f3640aabe060918da5f17d47cd27f7abb",
+        "eval_config.yaml": "0465aea7eded549e607c06206f47d71da38cf8a0cc6ea767761b29c4e5606ad0"
+      },
+      "zip_integrity": "PASS",
+      "model": "gemma-4-12b-it-qat-w4a16-ct",
+      "model_allowed": true,
+      "evaluation": {
+        "max_tool_calls": 20,
+        "max_time_minutes": 5,
+        "max_turns": 50
+      },
+      "compiled": {
+        "name": "argos_core",
+        "root": "LlmAgent",
+        "tools": [
+          "run_command",
+          "edit_file",
+          "write_file",
+          "get_status",
+          "submit_patch"
+        ],
+        "thinking_budget": 1024,
+        "max_output_tokens": 2048
+      },
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS",
+  "selected_version": "v0.9",
+  "submission_sha256": "4a5f116d9778f9c9e17530959dee1d898c79239a437320e143a175d83c0803ae",
+  "submission_files": [
+    "agent.yaml",
+    "eval_config.yaml"
+  ],
+  "submission_bytes": 1866
+}

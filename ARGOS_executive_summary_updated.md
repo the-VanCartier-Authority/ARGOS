@@ -1,3 +1,39 @@
+# ARGOS | Resumen ejecutivo acumulativo
+
+Corte: 2026-11-18T14:42:41.718726-06:00 · UTC 2026-11-18T20:42:41.718726+00:00.
+
+**ARGOS v0.9 enviado oficialmente con ID 58524819. Estado PENDING; score público No disponible todavía. Objetivo >0.06 pendiente de evaluación oficial; no se atribuye mejora de puntuación.**
+
+| Hito | Resultado verificable |
+| --- | --- |
+| Línea base v0.8 | ID 58410267, COMPLETE, público 0.06, paquete original intacto |
+| Única prueba privada v0.8 | fastapi_15589, Gemma4 12B, 4 L4, 182.989 s, resolved=false |
+| Diagnóstico comparado | Saturaciones 5→1; herramientas ejecutadas 11→20; ediciones 0→0; parche vacío; pruebas 0 |
+| Cuello de botella | Exploración sin ejecutar una hipótesis, seguida de agotamiento de herramientas |
+| Cambio v0.9 | Únicamente política de instrucción: reproducción ejecutable antes de seguir leyendo; reserva para editar/verificar |
+| Validación v0.9 | validate_directory PASS, compile_submission PASS; notebook CPU v1 COMPLETE |
+| Envío recibido | ID 58524819; 2026-11-18T14:39:15.643000-06:00; ZIP descargado idéntico, 1866 bytes |
+| Evaluación completada v0.9 | No confirmada; PENDING |
+| Tarea privada resuelta | No. v0.8 fastapi_15589 terminó false; no hubo GPU privada v0.9 |
+| Puntuación pública v0.9 | No disponible todavía |
+| Puntuación privada v0.9 | Sin dato disponible |
+| Error evaluador v0.9 | Ninguno reportado |
+| Cupo UTC tras envío | 1 de 1 usados, 0 disponibles |
+| main | Sin cambios, e968d4afb1d9df269614bb18e252c14cf9c1b211 |
+
+Recibido, evaluado y resuelto son hitos distintos. El nuevo ID y la descarga exacta prueban recepción; PENDING es el estado observado a 2026-11-18T20:42:10.771116+00:00. No se atribuye resolución de una tarea individual a partir de un score agregado. El API no entrega una fecha de actualización de estado.
+
+La política de v0.9 es una hipótesis de mejora generalizable; su compilación CPU no demuestra obediencia del modelo. No hay cambios de modelo, herramientas, generación, presupuestos o harness. El error histórico del resumidor no se observó y la compactación no quedó ejercitada.
+
+- [Informe completo](https://github.com/the-VanCartier-Authority/ARGOS/blob/experiment/argos-v09-reproduction-20261118/ARGOS_v09_cycle_report.md)
+- [Única corrida privada v0.8](https://www.kaggle.com/code/jafs696/argos-v08-private-fastapi15589-20261118/1)
+- [CPU v0.9](https://www.kaggle.com/code/jafs696/argos-v09-cpu-preflight-20261118/1)
+- [Historial oficial](https://www.kaggle.com/competitions/gemma-4-developer-agent/submissions)
+
+---
+
+## Historial conservado: corte anterior al ciclo v0.9
+
 # ARGOS | Resumen ejecutivo
 
 **Primer envío oficial evaluado · Submission ID 58410267 · Puntuación pública 0.06**
@@ -93,3 +129,4 @@ Consulta de solo lectura en el entorno de GitHub Actions ya configurado para ARG
   "limited_by_total": false
 }
 ```
+

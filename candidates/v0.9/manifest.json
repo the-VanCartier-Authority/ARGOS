@@ -1,0 +1,46 @@
+{
+  "version": "v0.9",
+  "sha256": "4a5f116d9778f9c9e17530959dee1d898c79239a437320e143a175d83c0803ae",
+  "bytes": 1866,
+  "baseline_sha256": "a060a2460f56a39b1f2473c255c82c003d87f334e0d0627c913d6f932833ad51",
+  "behavioral_change": "Only instruction: bounded observation followed by an executable behavioral reproduction before further source searches; reserve calls for edit/verify.",
+  "metadata_change": "description version label",
+  "changed_semantic_fields": [
+    "description",
+    "instruction"
+  ],
+  "unchanged_generation_config": {
+    "temperature": 0.2,
+    "top_p": 0.95,
+    "max_output_tokens": 2048,
+    "thinking_config": {
+      "thinking_budget": 1024,
+      "include_thoughts": true
+    }
+  },
+  "unchanged_model": "gemma-4-12b-it-qat-w4a16-ct",
+  "unchanged_evaluation": {
+    "evaluation": {
+      "max_tool_calls": 20,
+      "max_time_minutes": 5,
+      "max_turns": 50
+    }
+  },
+  "members_sha256": {
+    "agent.yaml": "ea2eab19008bdf7914aef4d45bd8af6f3640aabe060918da5f17d47cd27f7abb",
+    "eval_config.yaml": "0465aea7eded549e607c06206f47d71da38cf8a0cc6ea767761b29c4e5606ad0"
+  },
+  "evidence_v08_trace_sha256": "e1a185e5392af1fecc93a1de040977be209e90628aadf884260360a81ca73f74",
+  "gpu_private_runs_v08": 1,
+  "gpu_private_runs_v09": 0,
+  "acceptance_for_submission": [
+    "Official validate_directory PASS",
+    "Official compile_submission PASS",
+    "Allowed single base model",
+    "Private CPU notebook COMPLETE",
+    "Exact output ZIP hash match",
+    "UTC daily quota available",
+    "No pending official submission",
+    "Never modify main"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "variant": "v0.8",
+  "task_id": "fastapi_15589",
+  "repo": "fastapi/fastapi",
+  "base_commit": "22b02e26f9e8c7e32bd8266e2b0ebe8bb3a0db2b",
+  "model": "gemma-4-12b-it-qat-w4a16-ct",
+  "gpu_names": [
+    "NVIDIA L4",
+    "NVIDIA L4",
+    "NVIDIA L4",
+    "NVIDIA L4"
+  ],
+  "gpu_count": 4,
+  "tensor_parallel_size": 4,
+  "max_tool_calls": 20,
+  "max_time_minutes": 5.0,
+  "max_turns": 50,
+  "compaction_config": {
+    "compaction_interval": 15,
+    "overlap_size": 2,
+    "token_threshold": 14336,
+    "event_retention_size": 5
+  },
+  "candidate_archive_sha256": "a060a2460f56a39b1f2473c255c82c003d87f334e0d0627c913d6f932833ad51",
+  "cpu_preflight_result_sha256": "d3b3b416edb87bfaa8321aeab8824a479eea4c67baa3e38a8828c681c5d2a620",
+  "candidate_hashes_before_evaluation": {
+    "agent.yaml": "065578c1242767938ddee3df1d50e5eab1363d323ef62b9b3651befb00d39c8f",
+    "eval_config.yaml": "0465aea7eded549e607c06206f47d71da38cf8a0cc6ea767761b29c4e5606ad0"
+  },
+  "candidate_hashes_after_evaluation": {
+    "agent.yaml": "065578c1242767938ddee3df1d50e5eab1363d323ef62b9b3651befb00d39c8f",
+    "eval_config.yaml": "0465aea7eded549e607c06206f47d71da38cf8a0cc6ea767761b29c4e5606ad0"
+  },
+  "candidate_unchanged_during_evaluation": true,
+  "resolved": false,
+  "test_exit_code": -1,
+  "tests_executed_by_harness": false,
+  "patch_size_bytes": 0,
+  "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "runner_reported_tool_calls": 20,
+  "runner_reported_llm_calls": 22,
+  "atif_tool_call_events": 21,
+  "tool_calls_by_name": {
+    "run_command": 21
+  },
+  "first_edit_tool_event": null,
+  "error_message": "Agent exceeded tool call budget (20 calls)",
+  "compaction_error_in_result_or_adk_log": false,
+  "compaction_log_line_count": 0,
+  "reported_duration_seconds": 182.98891590699998,
+  "wall_duration_seconds": 182.991,
+  "atif_schema_version": "ATIF-v1.7",
+  "atif_trace_source": "evaluator_file",
+  "atif_trace_sha256": "e1a185e5392af1fecc93a1de040977be209e90628aadf884260360a81ca73f74"
+}

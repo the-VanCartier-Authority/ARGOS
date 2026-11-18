@@ -1,0 +1,31 @@
+{
+  "utc": "2026-11-18T20:39:11.383099+00:00",
+  "mexico_city": "2026-11-18T14:39:11.383099-06:00",
+  "competition": "gemma-4-developer-agent",
+  "kernel": "jafs696/argos-v09-cpu-preflight-20261118",
+  "kernel_version": 1,
+  "notebook_status": "jafs696/argos-v09-cpu-preflight-20261118/1 has status \"KernelWorkerStatus.COMPLETE\"",
+  "artifact": "submission.zip",
+  "artifact_sha256": "4a5f116d9778f9c9e17530959dee1d898c79239a437320e143a175d83c0803ae",
+  "selected_version": "v0.9",
+  "baseline_submission": 58410267,
+  "baseline_sha256": "a060a2460f56a39b1f2473c255c82c003d87f334e0d0627c913d6f932833ad51",
+  "submission_history_before": [
+    {
+      "ref": 58410267,
+      "fileName": "submission.zip",
+      "date": "2026-11-16T01:55:44.197000",
+      "description": "ARGOS v0.8 | Gemma 4 12B | thinking 1024 | CPU preflight PASS",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.06",
+      "privateScore": ""
+    }
+  ],
+  "kaggle_limits_before": {
+    "numTotal": 1,
+    "numAllowedNow": 1
+  },
+  "description": "ARGOS v0.9 | behavioral reproduction before source exploration | Gemma4 12B | CPU PASS",
+  "reference": 58524819,
+  "cli_ack": "Submission ref: 58524819\n0 submissions remaining today."
+}
