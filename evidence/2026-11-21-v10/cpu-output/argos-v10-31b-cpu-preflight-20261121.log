@@ -1,0 +1,171 @@
+[{"stream_name":"stderr","time":10.07373542,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.073877689,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.073883068,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.073886879,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.899156142,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.899198293,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.899203847999999,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.899208496,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.615260862,"data":"Processing /kaggle/input/datasets/metric/gemma-4-developer-agent-wheelhouse/google_genai-2.11.0-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":15.671380886,"data":"Processing /kaggle/input/datasets/metric/gemma-4-developer-agent-wheelhouse/google_adk-1.36.1-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":15.721541007,"data":"Processing /kaggle/input/datasets/metric/gemma-4-developer-agent-wheelhouse/adk_eval_core-0.1.0-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":15.736586761,"data":"Processing /kaggle/input/datasets/metric/gemma-4-developer-agent-wheelhouse/adk_submission-0.2.13-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":15.751169425,"data":"Processing /kaggle/input/datasets/metric/gemma-4-developer-agent-wheelhouse/swegemma-0.2.11-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":15.764874774,"data":"Installing collected packages: swegemma, google-genai, google-adk, adk-submission, adk-eval-core\n"}
+,{"stream_name":"stdout","time":15.81853835,"data":"Processing /kaggle/input/datasets/metric/gemma-4-developer-agent-wheelhouse/google_genai-2.11.0-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":15.818570372,"data":"Processing /kaggle/input/datasets/metric/gemma-4-developer-agent-wheelhouse/google_adk-1.36.1-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":15.818575486,"data":"Processing /kaggle/input/datasets/metric/gemma-4-developer-agent-wheelhouse/adk_eval_core-0.1.0-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":15.818579512,"data":"Processing /kaggle/input/datasets/metric/gemma-4-developer-agent-wheelhouse/adk_submission-0.2.13-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":15.818583482,"data":"Processing /kaggle/input/datasets/metric/gemma-4-developer-agent-wheelhouse/swegemma-0.2.11-py3-none-any.whl\n"}
+,{"stream_name":"stdout","time":15.818588042,"data":"Installing collected packages: swegemma, google-genai, google-adk, adk-submission, adk-eval-core\n"}
+,{"stream_name":"stdout","time":15.948594304,"data":"  Attempting uninstall: google-genai\n"}
+,{"stream_name":"stdout","time":16.151136028,"data":"  Attempting uninstall: google-genai\n"}
+,{"stream_name":"stdout","time":16.236938357,"data":"    Found existing installation: google-genai 1.68.0\n"}
+,{"stream_name":"stdout","time":16.306417901,"data":"    Uninstalling google-genai-1.68.0:\n"}
+,{"stream_name":"stdout","time":16.439680641,"data":"    Found existing installation: google-genai 1.68.0\n"}
+,{"stream_name":"stdout","time":16.43970722,"data":"    Uninstalling google-genai-1.68.0:\n"}
+,{"stream_name":"stdout","time":16.69191262,"data":"      Successfully uninstalled google-genai-1.68.0\n"}
+,{"stream_name":"stdout","time":16.894474831,"data":"      Successfully uninstalled google-genai-1.68.0\n"}
+,{"stream_name":"stdout","time":17.905956742,"data":"  Attempting uninstall: google-adk\n"}
+,{"stream_name":"stdout","time":18.108705954,"data":"  Attempting uninstall: google-adk\n"}
+,{"stream_name":"stdout","time":18.335267092,"data":"    Found existing installation: google-adk 1.29.0\n"}
+,{"stream_name":"stdout","time":18.47403042,"data":"    Uninstalling google-adk-1.29.0:\n"}
+,{"stream_name":"stdout","time":18.538167743,"data":"    Found existing installation: google-adk 1.29.0\n"}
+,{"stream_name":"stdout","time":18.538195159,"data":"    Uninstalling google-adk-1.29.0:\n"}
+,{"stream_name":"stdout","time":19.14550826,"data":"      Successfully uninstalled google-adk-1.29.0\n"}
+,{"stream_name":"stdout","time":19.348557822,"data":"      Successfully uninstalled google-adk-1.29.0\n"}
+,{"stream_name":"stdout","time":20.639148133,"data":"Successfully installed adk-eval-core-0.1.0 adk-submission-0.2.13 google-adk-1.36.1 google-genai-2.11.0 swegemma-0.2.11\n"}
+,{"stream_name":"stdout","time":20.817419297,"data":"Successfully installed adk-eval-core-0.1.0 adk-submission-0.2.13 google-adk-1.36.1 google-genai-2.11.0 swegemma-0.2.11\n"}
+,{"stream_name":"stdout","time":56.905379194,"data":"{\n"}
+,{"stream_name":"stdout","time":56.905416534,"data":"  \"timestamp_utc\": \"2026-11-21T22:22:30.583418+00:00\",\n"}
+,{"stream_name":"stdout","time":56.905423264,"data":"  \"python\": \"3.12.13\",\n"}
+,{"stream_name":"stdout","time":56.905429158,"data":"  \"mode\": \"Kaggle CPU preflight\",\n"}
+,{"stream_name":"stdout","time":56.905434613,"data":"  \"packages\": {\n"}
+,{"stream_name":"stdout","time":56.90543987,"data":"    \"adk-submission\": \"0.2.13\",\n"}
+,{"stream_name":"stdout","time":56.905454754,"data":"    \"google-adk\": \"1.36.1\",\n"}
+,{"stream_name":"stdout","time":56.905459808,"data":"    \"google-genai\": \"2.11.0\",\n"}
+,{"stream_name":"stdout","time":56.90546479,"data":"    \"swegemma\": \"0.2.11\",\n"}
+,{"stream_name":"stdout","time":56.905469724,"data":"    \"adk-eval-core\": \"0.1.0\"\n"}
+,{"stream_name":"stdout","time":56.905474774,"data":"  },\n"}
+,{"stream_name":"stdout","time":56.905479714,"data":"  \"wheel_sha256\": {\n"}
+,{"stream_name":"stdout","time":56.905484603,"data":"    \"google_genai-2.11.0-py3-none-any.whl\": \"5bc8186100e1d34d691fbe0cba392b7e04e98d286ca952323a6672d054accf95\",\n"}
+,{"stream_name":"stdout","time":56.905489633,"data":"    \"google_adk-1.36.1-py3-none-any.whl\": \"1a2f6868c509e3151fb0de3575a7d18b45c338be86f420924dad74e7193631a0\",\n"}
+,{"stream_name":"stdout","time":56.905493174,"data":"    \"adk_eval_core-0.1.0-py3-none-any.whl\": \"e614e1b2fe8d886a634871e4c57f9887e1cc66e8c27300f8503a43c6e3ca82f3\",\n"}
+,{"stream_name":"stdout","time":56.905496416,"data":"    \"adk_submission-0.2.13-py3-none-any.whl\": \"f156f0bd84580ccb9334726d114d7a5481f16d3a6e2887cc4d276ced0ef8d99d\",\n"}
+,{"stream_name":"stdout","time":56.905499645,"data":"    \"swegemma-0.2.11-py3-none-any.whl\": \"9ad876581f3acde8ec3c369858f0834e2b9f41a3cffce3ca42f09cb090aea9d3\"\n"}
+,{"stream_name":"stdout","time":56.905503434,"data":"  },\n"}
+,{"stream_name":"stdout","time":56.905508071,"data":"  \"experiment\": {\n"}
+,{"stream_name":"stdout","time":56.905513018,"data":"    \"version\": \"v1.0\",\n"}
+,{"stream_name":"stdout","time":56.905518155,"data":"    \"experimental_change\": \"model only\",\n"}
+,{"stream_name":"stdout","time":56.905523828,"data":"    \"baseline_version\": \"v0.9\",\n"}
+,{"stream_name":"stdout","time":56.905529365,"data":"    \"baseline_submission_id\": 58524819,\n"}
+,{"stream_name":"stdout","time":56.90554544,"data":"    \"baseline_public_score\": \"0.08\",\n"}
+,{"stream_name":"stdout","time":56.90554971,"data":"    \"baseline_sha256\": \"4a5f116d9778f9c9e17530959dee1d898c79239a437320e143a175d83c0803ae\",\n"}
+,{"stream_name":"stdout","time":56.90555386,"data":"    \"sha256\": \"42d91c4d5c3efddb8bc30b89e8a1f01baab9357fdca3866303789c2ddba9d3bd\",\n"}
+,{"stream_name":"stdout","time":56.905557974,"data":"    \"bytes\": 1867,\n"}
+,{"stream_name":"stdout","time":56.905562016,"data":"    \"old_model\": \"gemma-4-12b-it-qat-w4a16-ct\",\n"}
+,{"stream_name":"stdout","time":56.905565979,"data":"    \"model\": \"gemma-4-31b-it-qat-w4a16-ct\",\n"}
+,{"stream_name":"stdout","time":56.905569622,"data":"    \"changed_semantic_fields\": [\n"}
+,{"stream_name":"stdout","time":56.905573166,"data":"      \"model\"\n"}
+,{"stream_name":"stdout","time":56.905576466,"data":"    ],\n"}
+,{"stream_name":"stdout","time":56.905579818,"data":"    \"all_other_agent_bytes_unchanged\": true,\n"}
+,{"stream_name":"stdout","time":56.905583613,"data":"    \"eval_config_byte_identical\": true,\n"}
+,{"stream_name":"stdout","time":56.905586944,"data":"    \"tools\": [\n"}
+,{"stream_name":"stdout","time":56.905590717,"data":"      \"run_command\",\n"}
+,{"stream_name":"stdout","time":56.905594237,"data":"      \"edit_file\",\n"}
+,{"stream_name":"stdout","time":56.905597501,"data":"      \"write_file\",\n"}
+,{"stream_name":"stdout","time":56.90560082,"data":"      \"get_status\",\n"}
+,{"stream_name":"stdout","time":56.905604081,"data":"      \"submit_patch\"\n"}
+,{"stream_name":"stdout","time":56.905607402,"data":"    ],\n"}
+,{"stream_name":"stdout","time":56.905610619,"data":"    \"generate_content_config\": {\n"}
+,{"stream_name":"stdout","time":56.905613987,"data":"      \"temperature\": 0.2,\n"}
+,{"stream_name":"stdout","time":56.905617753,"data":"      \"top_p\": 0.95,\n"}
+,{"stream_name":"stdout","time":56.905621523,"data":"      \"max_output_tokens\": 2048,\n"}
+,{"stream_name":"stdout","time":56.90562513,"data":"      \"thinking_config\": {\n"}
+,{"stream_name":"stdout","time":56.905628717,"data":"        \"thinking_budget\": 1024,\n"}
+,{"stream_name":"stdout","time":56.905632252,"data":"        \"include_thoughts\": true\n"}
+,{"stream_name":"stdout","time":56.905635653,"data":"      }\n"}
+,{"stream_name":"stdout","time":56.905639059,"data":"    },\n"}
+,{"stream_name":"stdout","time":56.905642325,"data":"    \"evaluation\": {\n"}
+,{"stream_name":"stdout","time":56.905646014,"data":"      \"evaluation\": {\n"}
+,{"stream_name":"stdout","time":56.905649868,"data":"        \"max_tool_calls\": 20,\n"}
+,{"stream_name":"stdout","time":56.905653455,"data":"        \"max_time_minutes\": 5,\n"}
+,{"stream_name":"stdout","time":56.905657586,"data":"        \"max_turns\": 50\n"}
+,{"stream_name":"stdout","time":56.905661143,"data":"      }\n"}
+,{"stream_name":"stdout","time":56.905665026,"data":"    },\n"}
+,{"stream_name":"stdout","time":56.905670668,"data":"    \"instruction_sha256\": \"f265d2a09ac68477f5963dd46305a0aa837c1ab1d49d03e12bee77db1596acf8\",\n"}
+,{"stream_name":"stdout","time":56.905675483,"data":"    \"members_sha256\": {\n"}
+,{"stream_name":"stdout","time":56.905679236,"data":"      \"agent.yaml\": \"b40bcaf4dfa2482d8c047fc5e17fc83e950efca994744ad0390047aa89255c23\",\n"}
+,{"stream_name":"stdout","time":56.905683249,"data":"      \"eval_config.yaml\": \"0465aea7eded549e607c06206f47d71da38cf8a0cc6ea767761b29c4e5606ad0\"\n"}
+,{"stream_name":"stdout","time":56.905687355,"data":"    },\n"}
+,{"stream_name":"stdout","time":56.905691094,"data":"    \"baseline_members_sha256\": {\n"}
+,{"stream_name":"stdout","time":56.905700576,"data":"      \"agent.yaml\": \"ea2eab19008bdf7914aef4d45bd8af6f3640aabe060918da5f17d47cd27f7abb\",\n"}
+,{"stream_name":"stdout","time":56.905704912,"data":"      \"eval_config.yaml\": \"0465aea7eded549e607c06206f47d71da38cf8a0cc6ea767761b29c4e5606ad0\"\n"}
+,{"stream_name":"stdout","time":56.905709063,"data":"    },\n"}
+,{"stream_name":"stdout","time":56.905712758,"data":"    \"official_harness_readme_sha256\": \"445000219b803942c469391ec8b69791a31e9cec2f934738c767e34b5ca0aa1f\",\n"}
+,{"stream_name":"stdout","time":56.905717263,"data":"    \"private_gpu_evaluations_this_cycle\": 0\n"}
+,{"stream_name":"stdout","time":56.905721419,"data":"  },\n"}
+,{"stream_name":"stdout","time":56.905725096,"data":"  \"model_registry_allowlist\": [\n"}
+,{"stream_name":"stdout","time":56.90572911,"data":"    \"gemma-4-12b-it-qat-w4a16-ct\",\n"}
+,{"stream_name":"stdout","time":56.905732786,"data":"    \"gemma-4-31b-it-qat-w4a16-ct\",\n"}
+,{"stream_name":"stdout","time":56.905736659,"data":"    \"gemma-4-e2b-it-qat-w4a16-ct\",\n"}
+,{"stream_name":"stdout","time":56.905739893,"data":"    \"gemma-4-e4b-it-qat-w4a16-ct\"\n"}
+,{"stream_name":"stdout","time":56.905743295,"data":"  ],\n"}
+,{"stream_name":"stdout","time":56.905746994,"data":"  \"gpu\": false,\n"}
+,{"stream_name":"stdout","time":56.905750882,"data":"  \"inference\": false,\n"}
+,{"stream_name":"stdout","time":56.905754886,"data":"  \"candidates\": [\n"}
+,{"stream_name":"stdout","time":56.905758637,"data":"    {\n"}
+,{"stream_name":"stdout","time":56.905762315,"data":"      \"version\": \"v1.0\",\n"}
+,{"stream_name":"stdout","time":56.90576631,"data":"      \"validate_directory\": \"PASS\",\n"}
+,{"stream_name":"stdout","time":56.905770642,"data":"      \"compile_submission\": \"PASS\",\n"}
+,{"stream_name":"stdout","time":56.905787377,"data":"      \"source_sha256\": \"42d91c4d5c3efddb8bc30b89e8a1f01baab9357fdca3866303789c2ddba9d3bd\",\n"}
+,{"stream_name":"stdout","time":56.905791778,"data":"      \"baseline_model_only_comparison\": \"PASS\",\n"}
+,{"stream_name":"stdout","time":56.905796092,"data":"      \"instruction_sha256\": \"f265d2a09ac68477f5963dd46305a0aa837c1ab1d49d03e12bee77db1596acf8\",\n"}
+,{"stream_name":"stdout","time":56.90580043,"data":"      \"members_sha256\": {\n"}
+,{"stream_name":"stdout","time":56.90580441,"data":"        \"agent.yaml\": \"b40bcaf4dfa2482d8c047fc5e17fc83e950efca994744ad0390047aa89255c23\",\n"}
+,{"stream_name":"stdout","time":56.905809934,"data":"        \"eval_config.yaml\": \"0465aea7eded549e607c06206f47d71da38cf8a0cc6ea767761b29c4e5606ad0\"\n"}
+,{"stream_name":"stdout","time":56.90581413,"data":"      },\n"}
+,{"stream_name":"stdout","time":56.905817582,"data":"      \"zip_integrity\": \"PASS\",\n"}
+,{"stream_name":"stdout","time":56.905821766,"data":"      \"model\": \"gemma-4-31b-it-qat-w4a16-ct\",\n"}
+,{"stream_name":"stdout","time":56.905825899,"data":"      \"model_allowed\": true,\n"}
+,{"stream_name":"stdout","time":56.905830054,"data":"      \"evaluation\": {\n"}
+,{"stream_name":"stdout","time":56.90583285,"data":"        \"max_tool_calls\": 20,\n"}
+,{"stream_name":"stdout","time":56.905835796,"data":"        \"max_time_minutes\": 5,\n"}
+,{"stream_name":"stdout","time":56.905839737,"data":"        \"max_turns\": 50\n"}
+,{"stream_name":"stdout","time":56.905843431,"data":"      },\n"}
+,{"stream_name":"stdout","time":56.905847291,"data":"      \"compiled_instruction_and_generation_preserved\": true,\n"}
+,{"stream_name":"stdout","time":56.905851527,"data":"      \"compiled_model_binding\": \"openai/gemma-4-31b-it-qat-w4a16-ct\",\n"}
+,{"stream_name":"stdout","time":56.905860757,"data":"      \"compiled\": {\n"}
+,{"stream_name":"stdout","time":56.905865176,"data":"        \"name\": \"argos_core\",\n"}
+,{"stream_name":"stdout","time":56.905869117,"data":"        \"root\": \"LlmAgent\",\n"}
+,{"stream_name":"stdout","time":56.905873031,"data":"        \"tools\": [\n"}
+,{"stream_name":"stdout","time":56.905877304,"data":"          \"run_command\",\n"}
+,{"stream_name":"stdout","time":56.90588119,"data":"          \"edit_file\",\n"}
+,{"stream_name":"stdout","time":56.905886188,"data":"          \"write_file\",\n"}
+,{"stream_name":"stdout","time":56.90589022,"data":"          \"get_status\",\n"}
+,{"stream_name":"stdout","time":56.905894039,"data":"          \"submit_patch\"\n"}
+,{"stream_name":"stdout","time":56.905897854,"data":"        ],\n"}
+,{"stream_name":"stdout","time":56.905901586,"data":"        \"thinking_budget\": 1024,\n"}
+,{"stream_name":"stdout","time":56.905905505,"data":"        \"max_output_tokens\": 2048\n"}
+,{"stream_name":"stdout","time":56.905909414,"data":"      },\n"}
+,{"stream_name":"stdout","time":56.905914271,"data":"      \"status\": \"PASS\"\n"}
+,{"stream_name":"stdout","time":56.905918365,"data":"    }\n"}
+,{"stream_name":"stdout","time":56.905922031,"data":"  ],\n"}
+,{"stream_name":"stdout","time":56.90592583,"data":"  \"status\": \"PASS\",\n"}
+,{"stream_name":"stdout","time":56.905928557,"data":"  \"selected_version\": \"v1.0\",\n"}
+,{"stream_name":"stdout","time":56.905931942,"data":"  \"submission_sha256\": \"42d91c4d5c3efddb8bc30b89e8a1f01baab9357fdca3866303789c2ddba9d3bd\",\n"}
+,{"stream_name":"stdout","time":56.905935852,"data":"  \"submission_files\": [\n"}
+,{"stream_name":"stdout","time":56.905939599,"data":"    \"agent.yaml\",\n"}
+,{"stream_name":"stdout","time":56.905943527,"data":"    \"eval_config.yaml\"\n"}
+,{"stream_name":"stdout","time":56.905947586,"data":"  ],\n"}
+,{"stream_name":"stdout","time":56.905951529,"data":"  \"submission_bytes\": 1867\n"}
+,{"stream_name":"stdout","time":56.905955561,"data":"}\n"}
+,{"stream_name":"stderr","time":63.417706033,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":63.417746926,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":63.653374247,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":63.653409782,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":64.585075959,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":64.993692341,"data":"[NbConvertApp] Writing 26533 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":68.470742968,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":69.589350592,"data":"[NbConvertApp] Writing 332874 bytes to __results__.html\n"}
+]

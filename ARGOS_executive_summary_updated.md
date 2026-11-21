@@ -1,6 +1,34 @@
 # ARGOS | Resumen ejecutivo acumulativo
 
-Corte: 2026-11-18T14:42:41.718726-06:00 · UTC 2026-11-18T20:42:41.718726+00:00.
+Corte: 2026-11-21T16:25:49.921859-06:00 · UTC 2026-11-21T22:25:49.921859+00:00.
+
+**v0.9 ya evaluado: COMPLETE, público 0.08. v1.0 enviado oficialmente con ID 58689380, estado PENDING, score público No disponible.**
+
+| Versión | Submission ID | Modelo | Estado consultado | Score público | Score privado | Error |
+| --- | --- | --- | --- | ---: | --- | --- |
+| v0.8 | 58410267 | 12B QAT W4A16 | COMPLETE | 0.06 | No disponible | Ninguno |
+| v0.9 | 58524819 | 12B QAT W4A16 | COMPLETE | 0.08 | No disponible | Ninguno |
+| v1.0 | 58689380 | 31B QAT W4A16 | PENDING | No disponible | No disponible | Ninguno reportado |
+
+La base de v1.0 es v0.9, la mejor oficialmente evaluada al seleccionar el candidato. La única intervención es sustituir 12B por `gemma-4-31b-it-qat-w4a16-ct`; todos los demás bytes del agente y de eval_config.yaml se conservan. Herramientas, instrucciones, parámetros 2048/1024 y presupuestos 20 llamadas/5 min/50 turnos son idénticos. No hubo una nueva prueba privada de FastAPI ni otra inferencia privada.
+
+Validación oficial CPU: validate_directory PASS, compile_submission PASS y notebook v1 COMPLETE. El compilador enlazó 31B y preservó la instrucción y configuración completa. Candidato de 1867 bytes; SHA-256 `42d91c4d5c3efddb8bc30b89e8a1f01baab9357fdca3866303789c2ddba9d3bd`. El paquete recibido de Kaggle coincide byte a byte.
+
+Tercer envío recibido: 2026-11-21T16:24:40.693000-06:00. Última consulta: 2026-11-21T22:25:04.629409+00:00. Cupo tras envío: 1 usado, 0 disponible hoy UTC; 3 envíos históricos. main intacta en e968d4afb1d9df269614bb18e252c14cf9c1b211. Candidatos anteriores conservados.
+
+Objetivo >0.08 pendiente de evaluación; recepción confirmada no equivale a evaluación completada. La recepción, la evaluación completada y la resolución individual de tareas siguen registradas como hitos distintos. El API no expone la hora de cambio de estado. Las puntuaciones públicas no identifican qué tareas específicas se resolvieron.
+
+- [Informe del ciclo v1.0](https://github.com/the-VanCartier-Authority/ARGOS/blob/experiment/argos-v10-31b-20261121/ARGOS_v10_cycle_report.md)
+- [Notebook CPU v1.0](https://www.kaggle.com/code/jafs696/argos-v10-31b-cpu-preflight-20261121/1)
+- [Historial oficial](https://www.kaggle.com/competitions/gemma-4-developer-agent/submissions)
+
+---
+
+## Historial conservado: corte anterior a la consulta del 21 de noviembre
+
+# ARGOS | Resumen ejecutivo acumulativo
+
+Corte: 2026-11-18T14:44:07.025059-06:00 · UTC 2026-11-18T20:44:07.025059+00:00.
 
 **ARGOS v0.9 enviado oficialmente con ID 58524819. Estado PENDING; score público No disponible todavía. Objetivo >0.06 pendiente de evaluación oficial; no se atribuye mejora de puntuación.**
 
@@ -21,7 +49,7 @@ Corte: 2026-11-18T14:42:41.718726-06:00 · UTC 2026-11-18T20:42:41.718726+00:00.
 | Cupo UTC tras envío | 1 de 1 usados, 0 disponibles |
 | main | Sin cambios, e968d4afb1d9df269614bb18e252c14cf9c1b211 |
 
-Recibido, evaluado y resuelto son hitos distintos. El nuevo ID y la descarga exacta prueban recepción; PENDING es el estado observado a 2026-11-18T20:42:10.771116+00:00. No se atribuye resolución de una tarea individual a partir de un score agregado. El API no entrega una fecha de actualización de estado.
+Recibido, evaluado y resuelto son hitos distintos. El nuevo ID y la descarga exacta prueban recepción; PENDING es el estado observado a 2026-11-18T20:42:56.501226+00:00. No se atribuye resolución de una tarea individual a partir de un score agregado. El API no entrega una fecha de actualización de estado.
 
 La política de v0.9 es una hipótesis de mejora generalizable; su compilación CPU no demuestra obediencia del modelo. No hay cambios de modelo, herramientas, generación, presupuestos o harness. El error histórico del resumidor no se observó y la compactación no quedó ejercitada.
 

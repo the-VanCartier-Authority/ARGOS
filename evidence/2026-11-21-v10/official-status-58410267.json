@@ -1,0 +1,14 @@
+{
+  "submission_id": 58410267,
+  "status": "COMPLETE",
+  "file_name": "submission.zip",
+  "total_bytes_reported": 32201,
+  "description": "ARGOS v0.8 | Gemma 4 12B | thinking 1024 | CPU preflight PASS",
+  "error": null,
+  "public_score": "0.06",
+  "private_score": null,
+  "submitted_at_utc": "2026-11-16T01:55:44.197000+00:00",
+  "submitted_at_mexico_city": "2026-11-15T19:55:44.197000-06:00",
+  "kaggle_update_fields": {},
+  "verified_at_utc": "2026-11-21T22:19:13.341846+00:00"
+}

@@ -1,0 +1,11 @@
+--- v0.9/agent.yaml
++++ v1.0/agent.yaml
+@@ -21,7 +21,7 @@
+ - write_file
+ - get_status
+ - submit_patch
+-model: gemma-4-12b-it-qat-w4a16-ct
++model: gemma-4-31b-it-qat-w4a16-ct
+ generate_content_config:
+   temperature: 0.2
+   top_p: 0.95

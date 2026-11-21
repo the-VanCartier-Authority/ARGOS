@@ -1,0 +1,14 @@
+{
+  "submission_id": 58689380,
+  "candidate_sha256": "42d91c4d5c3efddb8bc30b89e8a1f01baab9357fdca3866303789c2ddba9d3bd",
+  "downloaded_sha256": "42d91c4d5c3efddb8bc30b89e8a1f01baab9357fdca3866303789c2ddba9d3bd",
+  "bytes": 1867,
+  "byte_identical_to_cpu_output_and_candidate": true,
+  "baselines_v08_v09_unchanged": true,
+  "official_history_total": 3,
+  "official_history_ids": [
+    58410267,
+    58524819,
+    58689380
+  ]
+}

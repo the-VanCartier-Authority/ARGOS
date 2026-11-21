@@ -1,0 +1,14 @@
+{
+  "submission_id": 58689380,
+  "status": "PENDING",
+  "file_name": "submission.zip",
+  "total_bytes_reported": 0,
+  "description": "ARGOS v1.0 | Gemma4 31B | model-only from v0.9 score 0.08 | CPU PASS",
+  "error": null,
+  "public_score": null,
+  "private_score": null,
+  "submitted_at_utc": "2026-11-21T22:24:40.693000+00:00",
+  "submitted_at_mexico_city": "2026-11-21T16:24:40.693000-06:00",
+  "kaggle_update_fields": {},
+  "verified_at_utc": "2026-11-21T22:25:04.629409+00:00"
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "ref": 58689380,
+    "fileName": "submission.zip",
+    "date": "2026-11-21T22:24:40.693000",
+    "description": "ARGOS v1.0 | Gemma4 31B | model-only from v0.9 score 0.08 | CPU PASS",
+    "status": "SubmissionStatus.PENDING",
+    "publicScore": "",
+    "privateScore": ""
+  },
+  {
+    "ref": 58524819,
+    "fileName": "submission.zip",
+    "date": "2026-11-18T20:39:15.643000",
+    "description": "ARGOS v0.9 | behavioral reproduction before source exploration | Gemma4 12B | CPU PASS",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.08",
+    "privateScore": ""
+  },
+  {
+    "ref": 58410267,
+    "fileName": "submission.zip",
+    "date": "2026-11-16T01:55:44.197000",
+    "description": "ARGOS v0.8 | Gemma 4 12B | thinking 1024 | CPU preflight PASS",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.06",
+    "privateScore": ""
+  }
+]

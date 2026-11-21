@@ -1,0 +1,41 @@
+{
+  "utc": "2026-11-21T22:24:34.422903+00:00",
+  "mexico_city": "2026-11-21T16:24:34.422903-06:00",
+  "competition": "gemma-4-developer-agent",
+  "kernel": "jafs696/argos-v10-31b-cpu-preflight-20261121",
+  "kernel_version": 1,
+  "notebook_status": "jafs696/argos-v10-31b-cpu-preflight-20261121/1 has status \"KernelWorkerStatus.COMPLETE\"",
+  "artifact": "submission.zip",
+  "artifact_sha256": "42d91c4d5c3efddb8bc30b89e8a1f01baab9357fdca3866303789c2ddba9d3bd",
+  "selected_version": "v1.0",
+  "baseline_submission": 58524819,
+  "baseline_sha256": "4a5f116d9778f9c9e17530959dee1d898c79239a437320e143a175d83c0803ae",
+  "baseline_score": "0.08",
+  "submission_history_before": [
+    {
+      "ref": 58524819,
+      "fileName": "submission.zip",
+      "date": "2026-11-18T20:39:15.643000",
+      "description": "ARGOS v0.9 | behavioral reproduction before source exploration | Gemma4 12B | CPU PASS",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.08",
+      "privateScore": ""
+    },
+    {
+      "ref": 58410267,
+      "fileName": "submission.zip",
+      "date": "2026-11-16T01:55:44.197000",
+      "description": "ARGOS v0.8 | Gemma 4 12B | thinking 1024 | CPU preflight PASS",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.06",
+      "privateScore": ""
+    }
+  ],
+  "kaggle_limits_before": {
+    "numTotal": 2,
+    "numAllowedNow": 1
+  },
+  "description": "ARGOS v1.0 | Gemma4 31B | model-only from v0.9 score 0.08 | CPU PASS",
+  "reference": 58689380,
+  "cli_ack": "Submission ref: 58689380\n0 submissions remaining today."
+}
