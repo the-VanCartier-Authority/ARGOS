@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="800" viewBox="0 0 860 800" role="img" aria-labelledby="title desc">
+  <title id="title">ARGOS architecture — as submitted and evaluated</title>
+  <desc id="desc">Layered diagram of the ARGOS agent submitted to the Google Gemma 4 Developer Agent Competition: Gemma 4 31B QAT reasoning engine, a single Google ADK LlmAgent, five official harness tools, and the OBSERVE, REPRODUCE, EDIT, VERIFY, SUBMIT workflow ending in a patch scored against official hermetic pytest tests.</desc>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#4a5568"/>
+    </marker>
+    <marker id="arrow-blue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#2b6cb0"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="860" height="800" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="430" y="40" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#1a202c">ARGOS — Architecture as Submitted</text>
+  <text x="430" y="66" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#4a5568">Google Gemma 4 Developer Agent Competition · Kaggle · single agent, YAML-only submission</text>
+
+  <!-- Layer 1: Model -->
+  <rect x="130" y="92" width="600" height="86" rx="8" fill="#ebf4ff" stroke="#2b6cb0" stroke-width="2"/>
+  <text x="430" y="120" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1a365d">Gemma 4 31B QAT</text>
+  <text x="430" y="144" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2d3748">Reasoning engine · checkpoint google/gemma-4-31B-it-qat-w4a16-ct</text>
+  <text x="430" y="164" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#4a5568">vLLM on 4× NVIDIA L4 · effective context 32K · temperature 0.2 · top_p 0.95</text>
+
+  <!-- Arrow 1 -->
+  <line x1="430" y1="178" x2="430" y2="204" stroke="#4a5568" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Layer 2: Agent -->
+  <rect x="130" y="204" width="600" height="86" rx="8" fill="#f0fff4" stroke="#276749" stroke-width="2"/>
+  <text x="430" y="232" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1c4532">ARGOS · Google ADK LlmAgent “argos_core”</text>
+  <text x="430" y="256" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2d3748">Orchestration · single agent, no sub-agents · output key repair_summary</text>
+  <text x="430" y="276" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#4a5568">Declarative agent.yaml + eval_config.yaml · no agent Python code</text>
+
+  <!-- Arrow 2 -->
+  <line x1="430" y1="290" x2="430" y2="316" stroke="#4a5568" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Layer 3: Tools -->
+  <rect x="60" y="316" width="740" height="128" rx="8" fill="#fffaf0" stroke="#975a16" stroke-width="2"/>
+  <text x="430" y="344" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#744210">5 official harness tools</text>
+
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2d3748">
+    <rect x="84" y="356" width="132" height="64" rx="6" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/>
+    <text x="150" y="380" text-anchor="middle" font-weight="bold">run_command</text>
+    <text x="150" y="400" text-anchor="middle" font-size="11" fill="#4a5568">shell · grep / sed</text>
+
+    <rect x="228" y="356" width="132" height="64" rx="6" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/>
+    <text x="294" y="380" text-anchor="middle" font-weight="bold">edit_file</text>
+    <text x="294" y="400" text-anchor="middle" font-size="11" fill="#4a5568">targeted edit</text>
+
+    <rect x="372" y="356" width="132" height="64" rx="6" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/>
+    <text x="438" y="380" text-anchor="middle" font-weight="bold">write_file</text>
+    <text x="438" y="400" text-anchor="middle" font-size="11" fill="#4a5568">create file</text>
+
+    <rect x="516" y="356" width="132" height="64" rx="6" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/>
+    <text x="582" y="380" text-anchor="middle" font-weight="bold">get_status</text>
+    <text x="582" y="400" text-anchor="middle" font-size="11" fill="#4a5568">working state</text>
+
+    <rect x="660" y="356" width="116" height="64" rx="6" fill="#ffffff" stroke="#cbd5e0" stroke-width="1"/>
+    <text x="718" y="380" text-anchor="middle" font-weight="bold">submit_patch</text>
+    <text x="718" y="400" text-anchor="middle" font-size="11" fill="#4a5568">submit for scoring</text>
+  </g>
+
+  <!-- Arrow 3 -->
+  <line x1="430" y1="444" x2="430" y2="470" stroke="#4a5568" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Layer 4: Workflow -->
+  <rect x="60" y="470" width="740" height="150" rx="8" fill="#faf5ff" stroke="#6b46c1" stroke-width="2"/>
+  <text x="430" y="498" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#44337a">Workflow (defined in the agent instruction)</text>
+
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1a202c">
+    <rect x="80" y="512" width="118" height="44" rx="6" fill="#ffffff" stroke="#6b46c1" stroke-width="1.5"/>
+    <text x="139" y="539" text-anchor="middle">OBSERVE</text>
+
+    <rect x="214" y="512" width="118" height="44" rx="6" fill="#ffffff" stroke="#6b46c1" stroke-width="1.5"/>
+    <text x="273" y="539" text-anchor="middle">REPRODUCE</text>
+
+    <rect x="348" y="512" width="118" height="44" rx="6" fill="#ffffff" stroke="#6b46c1" stroke-width="1.5"/>
+    <text x="407" y="539" text-anchor="middle">EDIT</text>
+
+    <rect x="482" y="512" width="118" height="44" rx="6" fill="#ffffff" stroke="#6b46c1" stroke-width="1.5"/>
+    <text x="541" y="539" text-anchor="middle">VERIFY</text>
+
+    <rect x="616" y="512" width="118" height="44" rx="6" fill="#ffffff" stroke="#6b46c1" stroke-width="1.5"/>
+    <text x="675" y="539" text-anchor="middle">SUBMIT</text>
+  </g>
+
+  <!-- Flow arrows between steps -->
+  <g stroke="#2b6cb0" stroke-width="2" marker-end="url(#arrow-blue)">
+    <line x1="198" y1="534" x2="212" y2="534"/>
+    <line x1="332" y1="534" x2="346" y2="534"/>
+    <line x1="466" y1="534" x2="480" y2="534"/>
+    <line x1="600" y1="534" x2="614" y2="534"/>
+  </g>
+
+  <text x="430" y="584" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#4a5568">Behavioral reproduction before any edit · verify with the same check that reproduced the failure ·</text>
+  <text x="430" y="602" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#4a5568">RED-GREEN handoff (v1.1): a failed assertion can be the expected RED, not an infrastructure failure</text>
+
+  <!-- Arrow 4 -->
+  <line x1="430" y1="620" x2="430" y2="646" stroke="#4a5568" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Layer 5: Evaluation -->
+  <rect x="130" y="646" width="600" height="76" rx="8" fill="#f7fafc" stroke="#2d3748" stroke-width="2"/>
+  <text x="430" y="674" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1a202c">Patch scored against official tests</text>
+  <text x="430" y="696" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#4a5568">Hermetic pytest in the evaluation sandbox · per-task limits: 20 tool calls, 5 min, 50 turns</text>
+  <text x="430" y="712" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#4a5568">Total budget: 12 h for ~120 tasks</text>
+
+  <!-- Footer -->
+  <text x="430" y="758" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-style="italic" fill="#718096">Submitted configuration only — no code-graph tools, no semantic retrieval, no sub-agents.</text>
+  <text x="430" y="778" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#a0aec0">The Van Cartier Authority · ARGOS v1.0 / v1.1 — final selected submissions</text>
+</svg>
